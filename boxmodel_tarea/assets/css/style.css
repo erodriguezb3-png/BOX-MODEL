@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #faf6f7; 
+    color: #413c3c;
+}
+
+header {
+    background-color: #f5e6e8; 
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 2px solid #ecd0d4;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #d73882;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #da8cb2;
+    font-size: 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    color: #c6508b;
+    font-size: 0.9rem;
+    border-top: 1px solid #ecd0d4;
+    background-color: #f5e6e8;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 40px auto; 
+    padding: 0 20px;
+}
+
+.productos {
+    display: flex;
+    flex-wrap: wrap;       
+    justify-content: center; 
+    gap: 30px;             
+}
+
+.producto {
+    background-color: #ffffff;
+    width: 310px;
+    height: auto;
+    padding: 24px;
+    margin: 10px; 
+    border: 1px solid #f0e2e4;
+    border-radius: 16px; 
+    box-shadow: 0 10px 20px rgba(92, 61, 66, 0.05); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(92, 61, 66, 0.12);
+}
+
+.imagen-contenedor {
+    width: 100%;
+    height: 180px;
+    background-color: #fffafb;
+    border: 1px solid #f6dde1;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.producto img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+.producto h3 {
+    font-size: 1.2rem;
+    color: #5c373d;
+    margin-bottom: 12px;
+}
+
+.producto p {
+    font-size: 0.9rem;
+    color: #4c2c3f;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1; 
+}
+
+.precio {
+    display: inline-block;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #ea8394; 
+    background-color: #fff0f2;
+    padding: 8px 26px;
+    border: 1px solid #f5c2ca;
+    border-radius: 25px;
+}
